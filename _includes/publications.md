@@ -3,6 +3,9 @@
 <div class="publications">
 {% assign publication_groups = site.data.publications.main | group_by: "topic" %}
 {% for group in publication_groups %}
+{% if site.data.publications.hidden_topics contains group.name %}
+{% continue %}
+{% endif %}
 {% if group.name != "" %}
 <h3 id="publications-{{ group.name | slugify }}">{{ group.name | escape }}</h3>
 {% endif %}

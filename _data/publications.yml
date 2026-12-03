@@ -44,3 +44,6 @@ main:
     code: https://github.com/Kamichanw/Speculative-Ensemble
     image: ./assets/img/paper4.png
     blog: https://kamichanw.github.io/publication/2025-02-01-cos
+
+hidden_topics:
+  - Efficient LLM Inference
