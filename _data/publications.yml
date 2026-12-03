@@ -19,9 +19,37 @@ main:
     image: ./assets/img/paper3.png
 
   - topic: Memory Mechanisms
+    title: "Beyond Recall: A Fine-Grained Multimodal Benchmark for Agent Memory across Images, Videos, and Documents"
+    authors: Chenyu Wang*, <strong>Junkai Chen*</strong>, Zhongkai Xue, Zhetao Guo, Shu Wu
+    conference_short: AAAI
+    conference: AAAI Conference on Artificial Intelligence <strong>(AAAI)</strong>, 2027.
+    pdf: https://beyond-recall.github.io/downloads/BeyondRecall.pdf
+    image: ./assets/img/beyond-recall.png
+    code: https://github.com/Moritze-Chenyu/BeyondRecall
+    page: https://beyond-recall.github.io/
+
+  - topic: Memory Mechanisms
+    title: "Open-MMUnlearning: Unifying Methods and Evaluation for MLLM Unlearning"
+    authors: <strong>Junkai Chen*</strong>, Yuhao He*, Qianshan Wei, Junxiang You, Jingwen Shao, Junkai Lin, Zhongkai Yue, Xiaotian Ye, Zhengbo Jiao, Jiali Cheng, Zhijie Deng, Kening Zheng, Ruiqi Liu, Hadi Amiri, Yi Yu, Zhenan Sun, Qi Li, Ka-Ho Chow, Sijia Liu, Liang Wang, Jiaqi Li, Shu Wu
+    accepted: false
+    conference: arXiv preprint, 2026.
+    pdf: https://arxiv.org/pdf/2610.10358
+    image: ./assets/img/open-mmunlearning.png
+    code: https://github.com/JunkaiChen1/Open-MMunlearning
+    page: https://open-mmunlearning.github.io/
+
+  - topic: Memory Mechanisms
+    title: "Is Forgetting Unified? Exploring Concept Unlearning in Unified Multimodal Models"
+    authors: Zhongkai Xue*, <strong>Junkai Chen*</strong>, Mingcong Lei*, Rumo Zhang, Yixiao Liu, Zhimin Sun, Shu Wu, Qiang Liu, Lihua Zhang, Liang Wang
+    accepted: false
+    conference: arXiv preprint, 2026.
+    pdf: https://arxiv.org/pdf/2611.04467
+    image: ./assets/img/unified-concept-unlearning.png
+
+  - topic: Memory Mechanisms
     title: "Visual-Noise Guided In-Context Distillation for Multimodal Large Language Model Unlearning"
     authors: <strong>Junkai Chen*</strong>, Yuhao He*, Junxiang You, Ruiqi Liu, Chenyu Wang, Shu Wu
-    status: under-review
+    accepted: false
     conference: Under Review.
     pdf: https://arxiv.org/pdf/2606.00105
     image: ./assets/img/paper6.png

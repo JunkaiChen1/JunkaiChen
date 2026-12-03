@@ -9,9 +9,9 @@
 {% if group.name != "" %}
 <h3 id="publications-{{ group.name | slugify }}">{{ group.name | escape }}</h3>
 {% endif %}
-{% assign accepted_papers = group.items | where_exp: "paper", "paper.status != 'under-review'" %}
-{% assign review_papers = group.items | where: "status", "under-review" %}
-{% assign ordered_papers = accepted_papers | concat: review_papers %}
+{% assign accepted_papers = group.items | where_exp: "paper", "paper.accepted != false" %}
+{% assign other_papers = group.items | where_exp: "paper", "paper.accepted == false" %}
+{% assign ordered_papers = accepted_papers | concat: other_papers %}
 <ol class="bibliography">
 
 {% for link in ordered_papers %}
