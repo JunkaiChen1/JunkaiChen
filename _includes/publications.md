@@ -1,9 +1,14 @@
 <h2 id="publications" style="margin: 2px 0px -15px;">Publications</h2>
 
 <div class="publications">
+{% assign publication_groups = site.data.publications.main | group_by: "topic" %}
+{% for group in publication_groups %}
+{% if group.name != "" %}
+<h3 id="publications-{{ group.name | slugify }}">{{ group.name | escape }}</h3>
+{% endif %}
 <ol class="bibliography">
 
-{% for link in site.data.publications.main %}
+{% for link in group.items %}
 
 <li>
 <div class="pub-row">
@@ -51,4 +56,5 @@
 {% endfor %}
 
 </ol>
+{% endfor %}
 </div>
