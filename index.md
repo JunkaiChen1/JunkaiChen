@@ -18,7 +18,7 @@ I'm Junkai Chen, a first-year Phd student at Institute of Automation, Chinese Ac
    
 - **[Feb. 2025]** 🎉 **1 paper** accepted to **CVPR 2025** (1 second author).
 - **[May. 2025]** 🎉 **2 papers** accepted to **ICML 2025** (2 co-author).
-- **[May. 2025]** 🎉 **2 papers** accepted to **Findings of ACL 2025** (2 co-first author).
+- **[May. 2025]** 🎉 **2 papers** accepted to **ACL 2025** (2 co-first author).
 - **[Dec. 2025]** 🎉 Selected as **Academic Star**. an award presented to the **top 10** undergraduates excelling in academic fields at my university.
 {% include_relative _includes/publications.md %}
 
