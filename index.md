@@ -9,7 +9,7 @@ I'm Junkai Chen, a first-year Phd student at Institute of Automation, Chinese Ac
 
 ## Research Interests
 
-- **Multimodal LLM:** Trustworthy, Interpretability, Hallucination
+- **Trustworthy Multimodal LLMs:** Interpretability, Hallucination
 - **Memory Mechanisms:** Agent Memory, Knowledge Editing, Machine Unlearning
 - **Post-Training:** Reinforcement Learning, On-Policy Distillation
 - **Recursive Self-Improvement:** Model RSI, Harness RSI, Reward RSI
