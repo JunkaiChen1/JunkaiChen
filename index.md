@@ -10,7 +10,7 @@ I'm Junkai Chen, a first-year Phd student at Institute of Automation, Chinese Ac
 ## Research Interests
 
 - **Multimodal LLM:** Trustworthy, Interpretability, Hallucination
-- **Memory:** Agent Memory, Knowledge Editing, Machine Unlearning
+- **Memory Mechanisms:** Agent Memory, Knowledge Editing, Machine Unlearning
 - **Post-Training:** Reinforcement Learning, On-Policy Distillation
 
 ## News
