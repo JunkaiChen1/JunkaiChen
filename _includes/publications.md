@@ -1,21 +1,17 @@
 <h2 id="publications" style="margin: 2px 0px -15px;">Publications</h2>
 
 <div class="publications">
-{% assign papers = site.data.publications.main %}
-{% assign accepted_groups = papers | where_exp: "paper", "paper.status != 'under-review'" | group_by: "topic" %}
-{% assign review_groups = papers | where: "status", "under-review" | group_by: "topic" %}
-{% assign publication_groups = accepted_groups | concat: review_groups %}
+{% assign publication_groups = site.data.publications.main | group_by: "topic" %}
 {% for group in publication_groups %}
 {% if group.name != "" %}
-{% assign heading = group.name %}
-{% if group.items.first.status == "under-review" %}
-{% assign heading = heading | append: " (Under Review)" %}
+<h3 id="publications-{{ group.name | slugify }}">{{ group.name | escape }}</h3>
 {% endif %}
-<h3 id="publications-{{ heading | slugify }}">{{ heading | escape }}</h3>
-{% endif %}
+{% assign accepted_papers = group.items | where_exp: "paper", "paper.status != 'under-review'" %}
+{% assign review_papers = group.items | where: "status", "under-review" %}
+{% assign ordered_papers = accepted_papers | concat: review_papers %}
 <ol class="bibliography">
 
-{% for link in group.items %}
+{% for link in ordered_papers %}
 
 <li>
 <div class="pub-row">
