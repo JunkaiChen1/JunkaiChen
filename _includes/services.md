@@ -2,17 +2,26 @@
 
 <p class="internship-entry">
   <img class="internship-logo" src="{{ '/assets/img/internship-hkust-gz.png' | relative_url }}" alt="" width="44" height="44">
-  <span><strong>[Jun. 2024 - Aug. 2024]</strong> Hong Kong University of Science and Technology(GZ) Supervised by <a href="https://xuminghu.github.io">Prof.Hu</a></span>
+  <span><strong>[Jun. 2024 - Aug. 2024]</strong> Hong Kong University of Science and Technology(GZ)</span>
 </p>
 
 <p class="internship-entry">
   <img class="internship-logo" src="{{ '/assets/img/internship-westlake.ico' | relative_url }}" alt="" width="44" height="44">
-  <span><strong>[Jan. 2025 - Mar. 2025]</strong> Westlake University Supervised by <a href="https://icoz69.github.io">Prof.Zhang</a></span>
+  <span><strong>[Jan. 2025 - Mar. 2025]</strong> Westlake University</span>
 </p>
 
 <p class="internship-entry">
   <img class="internship-logo" src="{{ '/assets/img/internship-bytedance.png' | relative_url }}" alt="" width="44" height="44">
   <span><strong>[Feb. 2026 - Aug. 2026]</strong> ByteDance Fanqie, AI Algorithm Intern</span>
+</p>
+<p class="internship-entry">
+  <img class="internship-logo" src="{{ '/assets/img/internship-kuaishou.png' | relative_url }}" alt="" width="44" height="44">
+  <span><strong>[Aug. 2026 - Nov. 2026]</strong> Kuaishou</span>
+</p>
+
+<p class="internship-entry">
+  <img class="internship-logo" src="{{ '/assets/img/internship-tiktok.png' | relative_url }}" alt="" width="44" height="44">
+  <span><strong>[Nov. 2026 - Present]</strong> ByteDance TikTok</span>
 </p>
 
 ## Mics
