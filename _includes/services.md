@@ -1,10 +1,19 @@
 ## Internship
 
-**[Jun. 2024 - Aug. 2024]** Hong Kong University of Science and Technology(GZ) Supervised by [Prof.Hu](https://xuminghu.github.io)
+<p class="internship-entry">
+  <img class="internship-logo" src="{{ '/assets/img/internship-hkust-gz.png' | relative_url }}" alt="" width="44" height="44">
+  <span><strong>[Jun. 2024 - Aug. 2024]</strong> Hong Kong University of Science and Technology(GZ) Supervised by <a href="https://xuminghu.github.io">Prof.Hu</a></span>
+</p>
 
-**[Jan. 2025 - Mar. 2025]** Westlake University Supervised by [Prof.Zhang](https://icoz69.github.io)
+<p class="internship-entry">
+  <img class="internship-logo" src="{{ '/assets/img/internship-westlake.ico' | relative_url }}" alt="" width="44" height="44">
+  <span><strong>[Jan. 2025 - Mar. 2025]</strong> Westlake University Supervised by <a href="https://icoz69.github.io">Prof.Zhang</a></span>
+</p>
 
-**[Feb. 2026 - Aug. 2026]** ByteDance Fanqie, AI Algorithm Intern
+<p class="internship-entry">
+  <img class="internship-logo" src="{{ '/assets/img/internship-bytedance.png' | relative_url }}" alt="" width="44" height="44">
+  <span><strong>[Feb. 2026 - Aug. 2026]</strong> ByteDance Fanqie, AI Algorithm Intern</span>
+</p>
 
 ## Mics
 
