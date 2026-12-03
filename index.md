@@ -12,7 +12,7 @@ I'm Junkai Chen, a first-year Phd student at Institute of Automation, Chinese Ac
 - **Multimodal LLM:** Trustworthy, Interpretability, Hallucination
 - **Memory Mechanisms:** Agent Memory, Knowledge Editing, Machine Unlearning
 - **Post-Training:** Reinforcement Learning, On-Policy Distillation
-- **Recursive Self-Improvement (RSI):** Model RSI, Harness RSI, Reward RSI
+- **Recursive Self-Improvement:** Model RSI, Harness RSI, Reward RSI
 
 ## News
    
