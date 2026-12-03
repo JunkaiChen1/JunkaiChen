@@ -6,7 +6,7 @@
 </p>
 
 <p class="internship-entry">
-  <img class="internship-logo" src="{{ '/assets/img/internship-westlake.ico' | relative_url }}" alt="" width="44" height="44">
+  <img class="internship-logo" src="{{ '/assets/img/internship-westlake.png' | relative_url }}" alt="" width="44" height="44">
   <span><strong>[Jan. 2025 - Mar. 2025]</strong> Westlake University</span>
 </p>
 
