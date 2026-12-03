@@ -28,7 +28,12 @@
   </div>
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
       <div class="title"><a href="{{ link.pdf }}">{{ link.title }}</a></div>
-      <div class="author">{{ link.authors }}</div>
+      {% assign authors = link.authors | split: ", " %}
+      {% assign displayed_authors = link.authors %}
+      {% if authors.size > 6 %}
+      {% assign displayed_authors = authors | slice: 0, 6 | join: ", " | append: ", et al." %}
+      {% endif %}
+      <div class="author">{{ displayed_authors }}</div>
       <div class="periodical"><em>{{ link.conference }}</em>
       </div>
     <div class="links">
