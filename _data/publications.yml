@@ -9,6 +9,7 @@ main:
     image: ./assets/img/paper1.png
     code: https://github.com/JackChen-seu/Reefknot
 
+
   - topic: Trustworthy Multimodal LLMs
     title: "Devils in Middle Layers of Large Vision-Language Models: Interpreting, Detecting and Mitigating Object Hallucinations via Attention Lens"
     authors: Zhangqi Jiang, <strong>Junkai Chen</strong>, Beier Zhu, Tingjin Luo, Yankun Shen, Xu Yang 
@@ -18,15 +19,6 @@ main:
     code: https://github.com/ZhangqiJiang07/middle_layers_indicating_hallucinations
     image: ./assets/img/paper3.png
 
-  - topic: Memory Mechanisms
-    title: "Beyond Recall: A Fine-Grained Multimodal Benchmark for Agent Memory across Images, Videos, and Documents"
-    authors: Chenyu Wang*, <strong>Junkai Chen*</strong>, Zhongkai Xue, Zhetao Guo, Shu Wu
-    conference_short: AAAI
-    conference: AAAI Conference on Artificial Intelligence <strong>(AAAI)</strong>, 2027.
-    pdf: https://beyond-recall.github.io/downloads/BeyondRecall.pdf
-    image: ./assets/img/beyond-recall.png
-    code: https://github.com/Moritze-Chenyu/BeyondRecall
-    page: https://beyond-recall.github.io/
 
   - topic: Memory Mechanisms
     title: "Open-MMUnlearning: Unifying Methods and Evaluation for MLLM Unlearning"
@@ -39,22 +31,6 @@ main:
     code: https://github.com/JunkaiChen1/Open-MMunlearning
     page: https://open-mmunlearning.github.io/
 
-  - topic: Memory Mechanisms
-    title: "Is Forgetting Unified? Exploring Concept Unlearning in Unified Multimodal Models"
-    authors: Zhongkai Xue*, <strong>Junkai Chen*</strong>, Mingcong Lei*, Rumo Zhang, Yixiao Liu, Zhimin Sun, Shu Wu, Qiang Liu, Lihua Zhang, Liang Wang
-    accepted: true
-    conference_short: ICLR
-    conference: International Conference on Learning Representations <strong>(ICLR)</strong>, 2027.
-    pdf: https://arxiv.org/pdf/2611.04467
-    image: ./assets/img/unified-concept-unlearning.png
-
-  - topic: Memory Mechanisms
-    title: "Visual-Noise Guided In-Context Distillation for Multimodal Large Language Model Unlearning"
-    authors: <strong>Junkai Chen*</strong>, Yuhao He*, Junxiang You, Ruiqi Liu, Chenyu Wang, Shu Wu
-    accepted: false
-    conference: Under Review.
-    pdf: https://arxiv.org/pdf/2606.00105
-    image: ./assets/img/paper6.png
 
   - topic: Memory Mechanisms
     title: "SAFEERASER: Enhancing Safety in Multimodal Large Language Models through Multimodal Machine Unlearning"
@@ -65,6 +41,37 @@ main:
     image: ./assets/img/paper5.png
     code: https://github.com/yuu250/SafeEraser
 
+
+  - topic: Memory Mechanisms
+    title: "Beyond Recall: A Fine-Grained Multimodal Benchmark for Agent Memory across Images, Videos, and Documents"
+    authors: Chenyu Wang*, <strong>Junkai Chen*</strong>, Zhongkai Xue, Zhetao Guo, Shu Wu
+    conference_short: AAAI
+    conference: AAAI Conference on Artificial Intelligence <strong>(AAAI)</strong>, 2027.
+    pdf: https://beyond-recall.github.io/downloads/BeyondRecall.pdf
+    image: ./assets/img/beyond-recall.png
+    code: https://github.com/Moritze-Chenyu/BeyondRecall
+    page: https://beyond-recall.github.io/
+
+
+  - topic: Memory Mechanisms
+    title: "Is Forgetting Unified? Exploring Concept Unlearning in Unified Multimodal Models"
+    authors: Zhongkai Xue*, <strong>Junkai Chen*</strong>, Mingcong Lei*, Rumo Zhang, Yixiao Liu, Zhimin Sun, Shu Wu, Qiang Liu, Lihua Zhang, Liang Wang
+    accepted: true
+    conference_short: ICLR
+    conference: International Conference on Learning Representations <strong>(ICLR)</strong>, 2027.
+    pdf: https://arxiv.org/pdf/2611.04467
+    image: ./assets/img/unified-concept-unlearning.png
+
+
+  - topic: Memory Mechanisms
+    title: "Visual-Noise Guided In-Context Distillation for Multimodal Large Language Model Unlearning"
+    authors: <strong>Junkai Chen*</strong>, Yuhao He*, Junxiang You, Ruiqi Liu, Chenyu Wang, Shu Wu
+    accepted: false
+    conference: Under Review.
+    pdf: https://arxiv.org/pdf/2606.00105
+    image: ./assets/img/paper6.png
+
+
   - topic: Efficient LLM Inference
     title: "Fast Large Language Model Collaborative Decoding via Speculation"
     authors: Jiale Fu*, Yuchu Jiang*, <strong>Junkai Chen</strong>, Jiaming Fan, Xin Geng, Xu Yang 
@@ -74,6 +81,8 @@ main:
     code: https://github.com/Kamichanw/Speculative-Ensemble
     image: ./assets/img/paper4.png
     blog: https://kamichanw.github.io/publication/2025-02-01-cos
+
+
 
 hidden_topics:
   - Efficient LLM Inference
