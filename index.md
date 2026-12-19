@@ -22,6 +22,7 @@ I'm Junkai Chen, a first-year Phd student at Institute of Automation, Chinese Ac
 - **[Dec. 2025]** 🎉 Selected as **Academic Star**. an award presented to the **top 10** undergraduates excelling in academic fields at my university.
 - **[Sep. 2026]** 🎉 **2 papers** accepted to **NeurIPS 2026** (2 co-author).
 - **[Dec. 2026]** 🎉 **2 papers** accepted to **AAAI 2027** (1 co-first author, 1 co-author).
+- **[Dec. 2026]** 🎉 **2 papers** accepted to **ICLR 2027** (1 co-first author, 1 First-author).
 {% include_relative _includes/publications.md %}
 
 {% include_relative _includes/services.md %}
