@@ -31,8 +31,9 @@ main:
   - topic: Memory Mechanisms
     title: "Open-MMUnlearning: Unifying Methods and Evaluation for MLLM Unlearning"
     authors: <strong>Junkai Chen*</strong>, Yuhao He*, Qianshan Wei, Junxiang You, Jingwen Shao, Junkai Lin, Zhongkai Yue, Xiaotian Ye, Zhengbo Jiao, Jiali Cheng, Zhijie Deng, Kening Zheng, Ruiqi Liu, Hadi Amiri, Yi Yu, Zhenan Sun, Qi Li, Ka-Ho Chow, Sijia Liu, Liang Wang, Jiaqi Li, Shu Wu
-    accepted: false
-    conference: arXiv preprint, 2026.
+    accepted: true
+    conference_short: ICLR
+    conference: International Conference on Learning Representations <strong>(ICLR)</strong>, 2027.
     pdf: https://arxiv.org/pdf/2610.10358
     image: ./assets/img/open-mmunlearning.png
     code: https://github.com/JunkaiChen1/Open-MMunlearning
@@ -41,8 +42,9 @@ main:
   - topic: Memory Mechanisms
     title: "Is Forgetting Unified? Exploring Concept Unlearning in Unified Multimodal Models"
     authors: Zhongkai Xue*, <strong>Junkai Chen*</strong>, Mingcong Lei*, Rumo Zhang, Yixiao Liu, Zhimin Sun, Shu Wu, Qiang Liu, Lihua Zhang, Liang Wang
-    accepted: false
-    conference: arXiv preprint, 2026.
+    accepted: true
+    conference_short: ICLR
+    conference: International Conference on Learning Representations <strong>(ICLR)</strong>, 2027.
     pdf: https://arxiv.org/pdf/2611.04467
     image: ./assets/img/unified-concept-unlearning.png
 
